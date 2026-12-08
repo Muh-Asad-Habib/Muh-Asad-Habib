@@ -6,17 +6,17 @@
 
 <p align="center">
   <a href="https://github.com/Muh-Asad-Habib">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=EF4444"/>
+    <img src="assets/badges/github.svg" alt="GitHub"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=Muh-Asad-Habib&label=Profile+Views&color=EF4444&style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Web-111827?style=flat-square&logo=googlechrome&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Mobile%20%26%20Desktop-111827?style=flat-square&logo=android&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/UI%2FUX%20Designer-111827?style=flat-square&logo=figma&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Cyber%20Security-111827?style=flat-square&logo=hackthebox&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Networking-111827?style=flat-square&logo=mikrotik&logoColor=EF4444"/>
+  <img src="assets/badges/full-stack-web.svg" alt="Full-Stack Web"/>
+  <img src="assets/badges/mobile-desktop.svg" alt="Mobile & Desktop"/>
+  <img src="assets/badges/ui-ux-designer.svg" alt="UI/UX Designer"/>
+  <img src="assets/badges/cyber-security.svg" alt="Cyber Security"/>
+  <img src="assets/badges/networking.svg" alt="Networking"/>
 </p>
 
 <p align="center">
@@ -51,12 +51,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Open%20Book.webp" width="30"/> Currently Learning
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Responsive_Design-111827?style=for-the-badge&logo=css&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Modern_UI_Design-111827?style=for-the-badge&logo=figma&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Java_Programming-111827?style=for-the-badge&logo=openjdk&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Python_Development-111827?style=for-the-badge&logo=python&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Android_(Kotlin)-111827?style=for-the-badge&logo=kotlin&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Network_Security-111827?style=for-the-badge&logo=hackthebox&logoColor=EF4444"/>
+  <img src="assets/badges/responsive-design.svg" alt="Responsive Design"/>
+  <img src="assets/badges/modern-ui-design.svg" alt="Modern UI Design"/>
+  <img src="assets/badges/java-programming.svg" alt="Java Programming"/>
+  <img src="assets/badges/python-development.svg" alt="Python Development"/>
+  <img src="assets/badges/android-kotlin.svg" alt="Android (Kotlin)"/>
+  <img src="assets/badges/network-security.svg" alt="Network Security"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:18181B,50:EF4444,100:18181B" width="100%"/>
