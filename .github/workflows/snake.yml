@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/top-langs.svg
           # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -59,6 +59,46 @@ jobs:
                   new = re.sub(r'\bheight="[\d.]+"', 'height="195"', tag, count=1)
                   new = re.sub(r'viewBox="0 0 ([\d.]+) [\d.]+"', r'viewBox="0 0 \1 195"', new, count=1)
                   p.write_text(svg.replace(tag, new, 1))
+
+      # The card has no "Others" entry, and a lower langs_count would inflate the percentages,
+      # so fetch every language and merge everything below the top 5 here.
+      - name: Group smaller languages as Others
+        shell: python
+        run: |
+          import re, pathlib
+          TOP, WIDTH = 5, 445
+          p = pathlib.Path("dist/top-langs.svg")
+          svg = p.read_text()
+          langs = [(name, float(pct), color) for color, name, pct in re.findall(
+              r'<circle[^>]*fill="(#[0-9A-Fa-f]{3,6})"\s*/>\s*<text[^>]*>\s*(.+?) ([\d.]+)%\s*</text>', svg)]
+          if not langs:
+              raise SystemExit("top-langs.svg: no languages found, card markup changed")
+          langs.sort(key=lambda lang: -lang[1])
+          if len(langs) > TOP:
+              top = langs[:TOP]
+              langs = top + [("Others", max(100 - sum(lang[1] for lang in top), 0), "#7C8BA1")]
+
+          bars, items, x = "", "", 0
+          rows = (len(langs) + 1) // 2
+          for i, (name, pct, color) in enumerate(langs):
+              w = WIDTH * pct / 100
+              bars += f'<rect mask="url(#rect-mask)" x="{x:.2f}" y="0" width="{w:.2f}" height="8" fill="{color}"/>\n'
+              x += w
+              items += (
+                  f'<g transform="translate({i // rows * 230}, {30 + i % rows * 31})">'
+                  f'<g class="stagger" style="animation-delay: {450 + i * 150}ms">'
+                  f'<circle cx="6" cy="6" r="6" fill="{color}"/>'
+                  f'<text x="20" y="11" class="lang-name">{name} {pct:.2f}%</text></g></g>\n')
+          mask = f'<mask id="rect-mask"><rect x="0" y="0" width="{WIDTH}" height="8" fill="white" rx="5"/></mask>\n'
+          svg, n = re.subn(r'(<svg data-testid="lang-items"[^>]*>).*?(</svg>)',
+                           lambda m: m[1] + mask + bars + items + m[2], svg, flags=re.S)
+          if n != 1:
+              raise SystemExit("top-langs.svg: language list not found, card markup changed")
+          svg = svg.replace("font: 400 11px", "font: 400 14px")
+          tag = re.search(r"<svg\b[^>]*>", svg).group(0)
+          new = re.sub(r'\bheight="[\d.]+"', 'height="195"', tag, count=1)
+          new = re.sub(r'viewBox="0 0 ([\d.]+) [\d.]+"', r'viewBox="0 0 \1 195"', new, count=1)
+          p.write_text(svg.replace(tag, new, 1))
 
       # Light-mode copies: white card, thin border, dark text, and a red that stays readable on white.
       - name: Create light cards

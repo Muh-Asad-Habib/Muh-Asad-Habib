@@ -6,17 +6,17 @@
 
 <p align="center">
   <a href="https://github.com/Muh-Asad-Habib">
-    <img src="assets/badges/github.svg" alt="GitHub"/>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/github.svg"/><img src="assets/badges/github.svg" alt="GitHub"/></picture>
   </a>
   <img src="https://komarev.com/ghpvc/?username=Muh-Asad-Habib&label=Profile+Views&color=FF3B3B&style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img src="assets/badges/full-stack-web.svg" alt="Full-Stack Web"/>
-  <img src="assets/badges/mobile-desktop.svg" alt="Mobile & Desktop"/>
-  <img src="assets/badges/ui-ux-designer.svg" alt="UI/UX Designer"/>
-  <img src="assets/badges/cyber-security.svg" alt="Cyber Security"/>
-  <img src="assets/badges/networking.svg" alt="Networking"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/full-stack-web.svg"/><img src="assets/badges/full-stack-web.svg" alt="Full-Stack Web"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/mobile-desktop.svg"/><img src="assets/badges/mobile-desktop.svg" alt="Mobile & Desktop"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/ui-ux-designer.svg"/><img src="assets/badges/ui-ux-designer.svg" alt="UI/UX Designer"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/cyber-security.svg"/><img src="assets/badges/cyber-security.svg" alt="Cyber Security"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/networking.svg"/><img src="assets/badges/networking.svg" alt="Networking"/></picture>
 </p>
 
 <p align="center">
@@ -55,12 +55,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Open%20Book.webp" width="30"/> Currently Learning
 
 <p align="center">
-  <img src="assets/badges/responsive-design.svg" alt="Responsive Design"/>
-  <img src="assets/badges/modern-ui-design.svg" alt="Modern UI Design"/>
-  <img src="assets/badges/java-programming.svg" alt="Java Programming"/>
-  <img src="assets/badges/python-development.svg" alt="Python Development"/>
-  <img src="assets/badges/android-kotlin.svg" alt="Android (Kotlin)"/>
-  <img src="assets/badges/network-security.svg" alt="Network Security"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/responsive-design.svg"/><img src="assets/badges/responsive-design.svg" alt="Responsive Design"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/modern-ui-design.svg"/><img src="assets/badges/modern-ui-design.svg" alt="Modern UI Design"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/java-programming.svg"/><img src="assets/badges/java-programming.svg" alt="Java Programming"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/python-development.svg"/><img src="assets/badges/python-development.svg" alt="Python Development"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/android-kotlin.svg"/><img src="assets/badges/android-kotlin.svg" alt="Android (Kotlin)"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/network-security.svg"/><img src="assets/badges/network-security.svg" alt="Network Security"/></picture>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
@@ -68,12 +68,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Bar%20Chart.webp" width="30"/> GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats.svg" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=111827&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&hide_border=true&card_width=495&card_height=195" alt="GitHub Streak" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats-light.svg" alt="GitHub Stats"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=111827&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&hide_border=true&card_width=495&card_height=195"/><img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=FFFFFF&stroke=D92231&currStreakNum=D92231&sideNums=D92231&ring=D92231&fire=D92231&currStreakLabel=D92231&sideLabels=334155&dates=334155&border=D0D7DE&card_width=495&card_height=195" alt="GitHub Streak"/></picture>
 </p>
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/top-langs.svg" alt="Top Languages" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/top-langs.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/top-langs-light.svg" alt="Top Languages"/></picture>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
