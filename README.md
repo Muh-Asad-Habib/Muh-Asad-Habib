@@ -69,7 +69,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats-light.svg" alt="GitHub Stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=1C2636&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&hide_border=true&card_width=495&card_height=195"/><img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=E9EEF5&stroke=C81E2C&currStreakNum=C81E2C&sideNums=C81E2C&ring=C81E2C&fire=C81E2C&currStreakLabel=C81E2C&sideLabels=334155&dates=334155&border=CBD5E1&card_width=495&card_height=195" alt="GitHub Streak"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=25141A&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&border=54252F&card_width=495&card_height=195"/><img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=FFF0F0&stroke=C81E2C&currStreakNum=C81E2C&sideNums=C81E2C&ring=C81E2C&fire=C81E2C&currStreakLabel=C81E2C&sideLabels=334155&dates=334155&border=F4C2C4&card_width=495&card_height=195" alt="GitHub Streak"/></picture>
 </p>
 
 <p align="center">
