@@ -8,7 +8,7 @@
   <a href="https://github.com/Muh-Asad-Habib">
     <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/github.svg"/><img src="assets/badges/github.svg" alt="GitHub"/></picture>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Muh-Asad-Habib&label=Profile+Views&color=FF3B3B&style=for-the-badge"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DMuh-Asad-Habib%26style%3Dflat&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&labelColor=25141A&color=FF3B3B"/><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DMuh-Asad-Habib%26style%3Dflat&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&labelColor=FFF0F0&color=C81E2C" alt="Profile Views"/></picture><img src="https://komarev.com/ghpvc/?username=Muh-Asad-Habib&style=pixel" width="1" height="1" alt=""/>
 </p>
 
 <p align="center">
