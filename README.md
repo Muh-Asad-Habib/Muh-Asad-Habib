@@ -5,10 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Muh-Asad-Habib">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/github.svg"/><img src="assets/badges/github.svg" alt="GitHub"/></picture>
-  </a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DMuh-Asad-Habib%26style%3Dflat&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&labelColor=25141A&color=FF3B3B"/><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DMuh-Asad-Habib%26style%3Dflat&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&labelColor=FFF0F0&color=C81E2C" alt="Profile Views"/></picture><img src="https://komarev.com/ghpvc/?username=Muh-Asad-Habib&style=pixel" width="1" height="1" alt=""/>
+  <a href="https://github.com/Muh-Asad-Habib"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/github.svg"/><img src="assets/badges/github.svg" alt="GitHub"/></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/profile-views.svg"/><img src="assets/badges/profile-views.svg" alt="Profile Views"/></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DMuh-Asad-Habib%26style%3Dflat&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=&style=for-the-badge&color=FF3B3B"/><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DMuh-Asad-Habib%26style%3Dflat&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=&style=for-the-badge&color=C81E2C" alt="Profile view count"/></picture><img src="https://komarev.com/ghpvc/?username=Muh-Asad-Habib&style=pixel" width="1" height="1" alt=""/>
 </p>
 
 <p align="center">
@@ -69,7 +67,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats-light.svg" alt="GitHub Stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=25141A&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&border=54252F&card_width=495&card_height=195"/><img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=FFF0F0&stroke=C81E2C&currStreakNum=C81E2C&sideNums=C81E2C&ring=C81E2C&fire=C81E2C&currStreakLabel=C81E2C&sideLabels=334155&dates=334155&border=F4C2C4&card_width=495&card_height=195" alt="GitHub Streak"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/streak.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/streak-light.svg" alt="GitHub Streak"/></picture>
 </p>
 
 <p align="center">
