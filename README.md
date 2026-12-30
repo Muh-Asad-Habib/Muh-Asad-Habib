@@ -23,7 +23,7 @@
   <i>Informatics student building practical web, Android, and desktop apps, with a strong interest in UI/UX and cybersecurity.</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Travel%20and%20Places/Rocket.webp" width="30"/> About Me
 
@@ -42,15 +42,15 @@
 
 <br clear="right"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Toolbox.webp" width="30"/> Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,java,kotlin,python,php,mysql,postgres,figma,androidstudio,idea,vscode,github,linux&perline=9&theme=dark"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,java,kotlin,python,php,mysql,postgres,figma,androidstudio,idea,vscode,github,linux&perline=9&theme=dark"/><img src="assets/tech-stack-light.svg" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Java, Kotlin, Python, PHP, MySQL, PostgreSQL, Figma, Android Studio, IntelliJ IDEA, VS Code, GitHub, Linux"/></picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Open%20Book.webp" width="30"/> Currently Learning
 
@@ -63,20 +63,20 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/dark/network-security.svg"/><img src="assets/badges/network-security.svg" alt="Network Security"/></picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Bar%20Chart.webp" width="30"/> GitHub Stats
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/stats-light.svg" alt="GitHub Stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=111827&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&hide_border=true&card_width=495&card_height=195"/><img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=FFFFFF&stroke=D92231&currStreakNum=D92231&sideNums=D92231&ring=D92231&fire=D92231&currStreakLabel=D92231&sideLabels=334155&dates=334155&border=D0D7DE&card_width=495&card_height=195" alt="GitHub Streak"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=1C2636&stroke=FF3B3B&currStreakNum=FF3B3B&sideNums=FF3B3B&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=CBD5E1&dates=CBD5E1&hide_border=true&card_width=495&card_height=195"/><img width="49%" src="https://streak-stats.demolab.com?user=Muh-Asad-Habib&theme=tokyonight&background=E9EEF5&stroke=C81E2C&currStreakNum=C81E2C&sideNums=C81E2C&ring=C81E2C&fire=C81E2C&currStreakLabel=C81E2C&sideLabels=334155&dates=334155&border=CBD5E1&card_width=495&card_height=195" alt="GitHub Streak"/></picture>
 </p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/top-langs.svg"/><img width="49%" src="https://raw.githubusercontent.com/Muh-Asad-Habib/Muh-Asad-Habib/output/top-langs-light.svg" alt="Top Languages"/></picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Animals%20and%20Nature/Snake.webp" width="30"/> Contribution Activity
 
@@ -88,7 +88,7 @@
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Trophy.webp" width="30"/> Goals
 
@@ -103,7 +103,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111827,50:FF3B3B,100:111827"/><img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:E9EEF5,50:C81E2C,100:E9EEF5" width="100%" alt=""/></picture>
 
 <h3 align="center">
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="25"/> Keep Learning • Keep Building • Keep Growing <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Sparkles.webp" width="25"/>

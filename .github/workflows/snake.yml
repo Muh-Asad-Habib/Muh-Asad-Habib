@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&icon_color=FF3B3B&text_color=CBD5E1&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=495&theme=tokyonight&bg_color=1C2636&title_color=FF3B3B&icon_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/stats.svg
           # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&card_width=495&theme=tokyonight&bg_color=1C2636&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/top-langs.svg
           # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -100,16 +100,16 @@ jobs:
           new = re.sub(r'viewBox="0 0 ([\d.]+) [\d.]+"', r'viewBox="0 0 \1 195"', new, count=1)
           p.write_text(svg.replace(tag, new, 1))
 
-      # Light-mode copies: white card, thin border, dark text, and a red that stays readable on white.
+      # Light-mode copies: soft gray-blue card, thin border, dark text, and a red that stays readable on it.
       - name: Create light cards
         shell: python
         run: |
           import pathlib
           colors = {
-              "#111827": "#FFFFFF",
+              "#1C2636": "#E9EEF5",
               "#CBD5E1": "#334155",
-              "#FF3B3B": "#D92231",
-              'stroke="#e4e2e2"': 'stroke="#D0D7DE"',
+              "#FF3B3B": "#C81E2C",
+              'stroke="#e4e2e2"': 'stroke="#CBD5E1"',
               'stroke-opacity="0"': 'stroke-opacity="1"',
           }
           for name in ("stats", "top-langs"):
@@ -120,30 +120,36 @@ jobs:
                   svg = svg.replace(old, new)
               pathlib.Path(f"dist/{name}-light.svg").write_text(svg)
 
-      # Keep GitHub's language colors, but lighten the ones too dark to read on the navy card.
-      - name: Lighten dark language colors
+      # Keep GitHub's language colors, but adjust the ones that blend into the dark or light card.
+      - name: Adjust language colors per card
         shell: python
         run: |
-          import re, pathlib
+          import colorsys, re, pathlib
 
           def luminance(rgb):
               c = [v / 255 for v in rgb]
               c = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in c]
               return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
 
-          def readable(color):
+          def readable(color, card, step, target):
               h = color[1:] if len(color) == 7 else "".join(ch * 2 for ch in color[1:])
-              rgb = [int(h[i:i + 2], 16) for i in (0, 2, 4)]
-              card = luminance((0x11, 0x18, 0x27))
-              while (luminance(rgb) + 0.05) / (card + 0.05) < 3:
-                  rgb = [round(v + (255 - v) * 0.1) for v in rgb]
-              return "#%02X%02X%02X" % tuple(rgb)
+              hue, light, sat = colorsys.rgb_to_hls(*(int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)))
+              while True:
+                  rgb = [round(v * 255) for v in colorsys.hls_to_rgb(hue, light, sat)]
+                  lo, hi = sorted((luminance(rgb), luminance(card)))
+                  if (hi + 0.05) / (lo + 0.05) >= target or not 0 < light < 1:
+                      return "#%02X%02X%02X" % tuple(rgb)
+                  light = min(max(light + step, 0), 1)
 
-          p = pathlib.Path("dist/top-langs.svg")
-          svg = p.read_text()
-          for c in set(re.findall(r'<circle[^>]*fill="(#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3}))"', svg)):
-              svg = svg.replace(f'fill="{c}"', f'fill="{readable(c)}"')
-          p.write_text(svg)
+          for name, card, step, target in (
+              ("top-langs", (0x1C, 0x26, 0x36), 0.02, 3),
+              ("top-langs-light", (0xE9, 0xEE, 0xF5), -0.02, 2),
+          ):
+              p = pathlib.Path(f"dist/{name}.svg")
+              svg = p.read_text()
+              for c in set(re.findall(r'<circle[^>]*fill="(#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3}))"', svg)):
+                  svg = svg.replace(f'fill="{c}"', f'fill="{readable(c, card, step, target)}"')
+              p.write_text(svg)
 
       - uses: Platane/snk@v3
         with:
