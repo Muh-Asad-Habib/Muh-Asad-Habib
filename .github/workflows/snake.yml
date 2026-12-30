@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=rust&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/top-langs.svg
           # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -60,17 +60,29 @@ jobs:
                   new = re.sub(r'viewBox="0 0 ([\d.]+) [\d.]+"', r'viewBox="0 0 \1 195"', new, count=1)
                   p.write_text(svg.replace(tag, new, 1))
 
-      # Recolor language bars/dots, alternating light and dark reds so neighbors stay distinct.
-      - name: Recolor top languages
+      # Keep GitHub's language colors, but lighten the ones too dark to read on the navy card.
+      - name: Lighten dark language colors
         shell: python
         run: |
           import re, pathlib
+
+          def luminance(rgb):
+              c = [v / 255 for v in rgb]
+              c = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in c]
+              return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+          def readable(color):
+              h = color[1:] if len(color) == 7 else "".join(ch * 2 for ch in color[1:])
+              rgb = [int(h[i:i + 2], 16) for i in (0, 2, 4)]
+              card = luminance((0x11, 0x18, 0x27))
+              while (luminance(rgb) + 0.05) / (card + 0.05) < 3:
+                  rgb = [round(v + (255 - v) * 0.1) for v in rgb]
+              return "#%02X%02X%02X" % tuple(rgb)
+
           p = pathlib.Path("dist/top-langs.svg")
           svg = p.read_text()
-          reds = ["#FF3B3B", "#FFB3AD", "#A30F1A", "#FF7A70", "#FFE1DE", "#C1121F", "#6B0F14", "#94A3B8"]
-          langs = list(dict.fromkeys(re.findall(r'<circle[^>]*fill="(#[0-9A-Fa-f]{3,6})"', svg)))
-          for i, c in enumerate(langs):
-              svg = svg.replace(f'fill="{c}"', f'fill="{reds[i % len(reds)]}"')
+          for c in set(re.findall(r'<circle[^>]*fill="(#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3}))"', svg)):
+              svg = svg.replace(f'fill="{c}"', f'fill="{readable(c)}"')
           p.write_text(svg)
 
       - uses: Platane/snk@v3
