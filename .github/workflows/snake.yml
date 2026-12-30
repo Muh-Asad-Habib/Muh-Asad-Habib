@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/top-langs.svg
           # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -59,6 +59,26 @@ jobs:
                   new = re.sub(r'\bheight="[\d.]+"', 'height="195"', tag, count=1)
                   new = re.sub(r'viewBox="0 0 ([\d.]+) [\d.]+"', r'viewBox="0 0 \1 195"', new, count=1)
                   p.write_text(svg.replace(tag, new, 1))
+
+      # Light-mode copies: white card, thin border, dark text, and a red that stays readable on white.
+      - name: Create light cards
+        shell: python
+        run: |
+          import pathlib
+          colors = {
+              "#111827": "#FFFFFF",
+              "#CBD5E1": "#334155",
+              "#FF3B3B": "#D92231",
+              'stroke="#e4e2e2"': 'stroke="#D0D7DE"',
+              'stroke-opacity="0"': 'stroke-opacity="1"',
+          }
+          for name in ("stats", "top-langs"):
+              svg = pathlib.Path(f"dist/{name}.svg").read_text()
+              for old, new in colors.items():
+                  if old not in svg:
+                      raise SystemExit(f"{name}.svg: {old} not found, card markup changed")
+                  svg = svg.replace(old, new)
+              pathlib.Path(f"dist/{name}-light.svg").write_text(svg)
 
       # Keep GitHub's language colors, but lighten the ones too dark to read on the navy card.
       - name: Lighten dark language colors
