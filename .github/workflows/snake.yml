@@ -2,16 +2,20 @@ name: Generate Profile Assets
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    # Hourly, off the top of the hour, when GitHub delays scheduled runs the most.
+    - cron: "17 * * * *"
 
   workflow_dispatch:
 
   push:
     branches: [main]
-    paths: [.github/workflows/snake.yml]
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -23,17 +27,23 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=495&theme=tokyonight&bg_color=0D1117&title_color=EF4444&icon_color=EF4444&text_color=94A3B8&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&icon_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          # Keep the previously published card instead of publishing an error card.
+          fail_on_error: true
 
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=rust&card_width=495&theme=tokyonight&bg_color=0D1117&title_color=EF4444&text_color=94A3B8&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=rust&card_width=495&theme=tokyonight&bg_color=111827&title_color=FF3B3B&text_color=CBD5E1&hide_border=true
           path: dist/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # STATS_TOKEN (read-only PAT) adds private repos; the default token only sees public ones.
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          # Keep the previously published card instead of publishing an error card.
+          fail_on_error: true
 
       # Pad cards to 495x195 so they match the streak card in the README.
       - name: Normalize card height
@@ -50,14 +60,14 @@ jobs:
                   new = re.sub(r'viewBox="0 0 ([\d.]+) [\d.]+"', r'viewBox="0 0 \1 195"', new, count=1)
                   p.write_text(svg.replace(tag, new, 1))
 
-      # Recolor language bars/dots to red shades so the card has no blue.
+      # Recolor language bars/dots, alternating light and dark reds so neighbors stay distinct.
       - name: Recolor top languages
         shell: python
         run: |
           import re, pathlib
           p = pathlib.Path("dist/top-langs.svg")
           svg = p.read_text()
-          reds = ["#7F1D1D", "#991B1B", "#B91C1C", "#DC2626", "#EF4444", "#F87171", "#FCA5A5", "#FECACA"]
+          reds = ["#FF3B3B", "#FFB3AD", "#A30F1A", "#FF7A70", "#FFE1DE", "#C1121F", "#6B0F14", "#94A3B8"]
           langs = list(dict.fromkeys(re.findall(r'<circle[^>]*fill="(#[0-9A-Fa-f]{3,6})"', svg)))
           for i, c in enumerate(langs):
               svg = svg.replace(f'fill="{c}"', f'fill="{reds[i % len(reds)]}"')
@@ -68,8 +78,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # High-contrast palettes: eaten cells revert to the first (empty) color.
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#18181B&color_dots=#E5E7EB,#FECACA,#F87171,#EF4444,#B91C1C
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#FEE2E2&color_dots=#1F2937,#7F1D1D,#B91C1C,#DC2626,#EF4444
+            dist/github-contribution-grid-snake.svg?color_snake=#111827&color_dots=#E5E7EB,#FFB3AD,#FF7A70,#FF3B3B,#A30F1A
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FEE2E2&color_dots=#1F2937,#5C1116,#A30F1A,#E02430,#FF5A52
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
