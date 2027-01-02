@@ -1,0 +1,146 @@
+
+      <svg
+        width="495"
+        height="195"
+        viewBox="0 0 495 195"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-labelledby="descId"
+      >
+        <title id="titleId"></title>
+        <desc id="descId"></desc>
+        <style>
+          .header {
+            font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #FF3B3B;
+            animation: fadeInAnimation 0.8s ease-in-out forwards;
+          }
+          @supports(-moz-appearance: auto) {
+            /* Selector detects Firefox */
+            .header { font-size: 15.5px; }
+          }
+          
+    @keyframes slideInAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: calc(100%-100px);
+      }
+    }
+    @keyframes growWidthAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #CBD5E1;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .stat { font-size:12px; }
+    }
+    .bold { font-weight: 700 }
+    .lang-name {
+      font: 700 14px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #CBD5E1;
+    }
+    .stagger {
+      opacity: 0;
+      animation: fadeInAnimation 0.3s ease-in-out forwards;
+    }
+    #rect-mask rect{
+      animation: slideInAnimation 1s ease-in-out forwards;
+    }
+    .lang-progress{
+      animation: growWidthAnimation 0.6s ease-in-out forwards;
+    }
+    .progress-background { fill: #ddd; }
+    
+          
+
+          
+      /* Animations */
+      @keyframes scaleInAnimation {
+        from {
+          transform: translate(-5px, 5px) scale(0);
+        }
+        to {
+          transform: translate(-5px, 5px) scale(1);
+        }
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    
+          
+        </style>
+
+        
+        <defs>
+          
+          
+        </defs>
+        
+
+        <rect
+          data-testid="card-bg"
+          class="card-bg"
+          x="0.5"
+          y="0.5"
+          rx="4.5"
+          height="99%"
+          stroke="#54252F"
+          width="494"
+          fill="#25141A"
+          stroke-opacity="1"
+        />
+
+        
+      <g
+        data-testid="card-title"
+        transform="translate(25, 35)"
+      >
+        <g transform="translate(0, 0)">
+      <text
+        x="0"
+        y="0"
+        class="header"
+        data-testid="header"
+      >Most Used Languages</text>
+    </g>
+      </g>
+    
+
+        <g
+          data-testid="main-card-body"
+          transform="translate(0, 55)"
+        >
+          
+    <svg data-testid="lang-items" x="25"><mask id="rect-mask"><rect x="0" y="0" width="445" height="8" fill="white" rx="5"/></mask>
+<rect mask="url(#rect-mask)" x="0.00" y="0" width="152.23" height="8" fill="#F1E05A"/>
+<rect mask="url(#rect-mask)" x="152.23" y="0" width="97.45" height="8" fill="#3572A5"/>
+<rect mask="url(#rect-mask)" x="249.69" y="0" width="87.40" height="8" fill="#3178C6"/>
+<rect mask="url(#rect-mask)" x="337.09" y="0" width="58.38" height="8" fill="#E34C26"/>
+<rect mask="url(#rect-mask)" x="395.47" y="0" width="17.62" height="8" fill="#FCB32C"/>
+<rect mask="url(#rect-mask)" x="413.09" y="0" width="31.91" height="8" fill="#7C8BA1"/>
+<g transform="translate(0, 30)"><g class="stagger" style="animation-delay: 450ms"><circle cx="6" cy="6" r="6" fill="#F1E05A"/><text x="20" y="11" class="lang-name">JavaScript 34.21%</text></g></g>
+<g transform="translate(0, 61)"><g class="stagger" style="animation-delay: 600ms"><circle cx="6" cy="6" r="6" fill="#3572A5"/><text x="20" y="11" class="lang-name">Python 21.90%</text></g></g>
+<g transform="translate(0, 92)"><g class="stagger" style="animation-delay: 750ms"><circle cx="6" cy="6" r="6" fill="#3178C6"/><text x="20" y="11" class="lang-name">TypeScript 19.64%</text></g></g>
+<g transform="translate(230, 30)"><g class="stagger" style="animation-delay: 900ms"><circle cx="6" cy="6" r="6" fill="#E34C26"/><text x="20" y="11" class="lang-name">HTML 13.12%</text></g></g>
+<g transform="translate(230, 61)"><g class="stagger" style="animation-delay: 1050ms"><circle cx="6" cy="6" r="6" fill="#FCB32C"/><text x="20" y="11" class="lang-name">MDX 3.96%</text></g></g>
+<g transform="translate(230, 92)"><g class="stagger" style="animation-delay: 1200ms"><circle cx="6" cy="6" r="6" fill="#7C8BA1"/><text x="20" y="11" class="lang-name">Others 7.17%</text></g></g>
+</svg>
+  
+        </g>
+      </svg>
+    
